@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ronewa Creations | Landscaping, Garden Maintenance &amp; Irrigation in Gauteng</title>
+<meta name="description" content="Functional, sustainable and beautiful gardens for homes, business and government. Botany and horticulture expertise. Get a free quote on WhatsApp today.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green:#037C24; --green-dark:#025a1a; --forest:#012A0C;
+    --brown:#491F0B; --gold:#D4B142; --gold-soft:#e7c976;
+    --ink:#1c2418; --muted:#5c6a57; --line:#e4e9e0;
+    --bg:#ffffff; --bg-soft:#f4f7f1; --wa:#25D366;
+    --radius:16px; --shadow:0 18px 40px -18px rgba(1,42,12,.35);
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Inter",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,h4{font-family:"Fraunces",Georgia,serif;line-height:1.12;letter-spacing:-.01em;font-weight:600;color:var(--forest)}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px}
+  section{padding:84px 0}
+  .eyebrow{font-family:"Inter";font-weight:700;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--green);margin-bottom:14px}
+
+  /* Concept banner */
+  .concept{background:var(--forest);color:#fff;text-align:center;font-size:.82rem;padding:9px 16px;letter-spacing:.02em}
+  .concept b{color:var(--gold-soft)}
+
+  /* Buttons */
+  .btn{display:inline-flex;align-items:center;gap:9px;font-weight:600;font-size:1rem;padding:15px 26px;border-radius:999px;transition:transform .15s ease,box-shadow .15s ease,background .15s ease;white-space:nowrap}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-wa{background:var(--wa);color:#fff;box-shadow:0 10px 24px -8px rgba(37,211,102,.6)}
+  .btn-call{background:var(--gold);color:var(--forest);box-shadow:0 10px 24px -10px rgba(212,177,66,.7)}
+  .btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.5)}
+  .btn-green{background:var(--green);color:#fff;box-shadow:0 10px 24px -10px rgba(3,124,36,.6)}
+  .btn svg{width:19px;height:19px;fill:currentColor}
+
+  /* Header */
+  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:74px}
+  .brand{display:flex;align-items:center;gap:12px;font-family:"Fraunces";font-weight:700;font-size:1.18rem;color:var(--forest)}
+  .brand img{height:46px;width:auto}
+  .nav-links{display:flex;gap:30px;font-weight:500;font-size:.95rem;color:var(--ink)}
+  .nav-links a:hover{color:var(--green)}
+  .nav-cta{display:flex;gap:12px;align-items:center}
+  .nav-cta .btn{padding:11px 20px;font-size:.92rem}
+  .burger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:6px}
+  .burger span{width:26px;height:2.5px;background:var(--forest);border-radius:2px}
+
+  /* Hero */
+  .hero{position:relative;color:#fff;overflow:hidden}
+  .hero-bg{position:absolute;inset:0;z-index:0}
+  .hero-bg img{width:100%;height:100%;object-fit:cover}
+  .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,rgba(1,42,12,.92) 0%,rgba(1,42,12,.75) 45%,rgba(2,90,26,.35) 100%)}
+  .hero-inner{position:relative;z-index:1;padding:96px 0 104px;max-width:720px}
+  .hero h1{color:#fff;font-size:clamp(2.4rem,5.4vw,3.9rem);font-weight:700}
+  .hero h1 .accent{color:var(--gold-soft)}
+  .hero p.lead{font-size:1.18rem;margin:22px 0 12px;color:#eef3ea;max-width:600px}
+  .hero .micro{font-size:.95rem;color:#cfe0c8;margin-bottom:30px}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+  .hero-trust{margin-top:34px;display:flex;align-items:center;gap:10px;font-size:.9rem;color:#dbe7d4}
+  .stars{color:var(--gold-soft);letter-spacing:2px}
+
+  /* Trust strip */
+  .trust{background:var(--bg-soft);border-bottom:1px solid var(--line);padding:30px 0}
+  .trust-inner{display:flex;align-items:center;justify-content:center;gap:42px;flex-wrap:wrap}
+  .trust span{font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .trust img{height:46px;width:auto;filter:grayscale(1);opacity:.72;transition:.2s}
+  .trust img:hover{filter:none;opacity:1}
+
+  /* Section heads */
+  .shead{max-width:680px;margin-bottom:50px}
+  .shead.center{margin-left:auto;margin-right:auto;text-align:center}
+  .shead h2{font-size:clamp(1.9rem,3.6vw,2.7rem)}
+  .shead p{color:var(--muted);font-size:1.08rem;margin-top:14px}
+
+  /* Services */
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease}
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+  .card-img{height:210px;overflow:hidden}
+  .card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+  .card:hover .card-img img{transform:scale(1.06)}
+  .card-body{padding:26px 24px 28px;display:flex;flex-direction:column;flex:1}
+  .card-body h3{font-size:1.35rem;margin-bottom:10px}
+  .card-body p{color:var(--muted);font-size:.97rem;flex:1}
+  .card-link{margin-top:18px;font-weight:600;color:var(--green);font-size:.95rem;display:inline-flex;align-items:center;gap:6px}
+
+  /* Why band */
+  .why{background:var(--forest);color:#fff}
+  .why .shead h2{color:#fff}
+  .why .shead p{color:#cfe0c8}
+  .why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;margin-top:10px}
+  .why-item h3{color:var(--gold-soft);font-size:2.6rem;font-family:"Fraunces";font-weight:700}
+  .why-item p{color:#dbe7d4;margin-top:6px;font-size:.97rem}
+  .why-points{display:grid;grid-template-columns:repeat(2,1fr);gap:18px 40px;margin-top:52px}
+  .why-point{display:flex;gap:14px;align-items:flex-start}
+  .why-point svg{width:24px;height:24px;flex:none;fill:var(--gold-soft);margin-top:2px}
+  .why-point b{display:block;color:#fff;font-weight:600;margin-bottom:2px}
+  .why-point span{color:#cfe0c8;font-size:.95rem}
+
+  /* Gallery */
+  .gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:200px;gap:14px}
+  .gallery a{overflow:hidden;border-radius:12px;position:relative}
+  .gallery img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+  .gallery a:hover img{transform:scale(1.08)}
+  .gallery .tall{grid-row:span 2}
+  .gallery .wide{grid-column:span 2}
+
+  /* Testimonials */
+  .tgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+  .quote{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:var(--radius);padding:32px 30px}
+  .quote .stars{font-size:1.05rem;margin-bottom:14px;display:block}
+  .quote p{font-size:1.08rem;color:var(--ink);font-style:italic}
+  .quote .who{margin-top:18px;font-style:normal}
+  .quote .who b{display:block;color:var(--forest);font-family:"Fraunces"}
+  .quote .who span{color:var(--muted);font-size:.9rem}
+
+  /* CTA / quote */
+  .quotecta{position:relative;color:#fff;overflow:hidden}
+  .quotecta .hero-bg::after{background:linear-gradient(180deg,rgba(1,42,12,.86),rgba(2,90,26,.8))}
+  .quote-inner{position:relative;z-index:1;text-align:center;max-width:680px;margin:0 auto}
+  .quote-inner h2{color:#fff;font-size:clamp(2rem,4vw,2.9rem)}
+  .quote-inner p{color:#eef3ea;font-size:1.15rem;margin:18px 0 30px}
+  .quote-form{background:#fff;border-radius:20px;padding:30px;margin-top:38px;text-align:left;box-shadow:var(--shadow)}
+  .quote-form .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .quote-form label{font-size:.85rem;font-weight:600;color:var(--forest);display:block;margin:0 0 6px}
+  .quote-form input,.quote-form select,.quote-form textarea{width:100%;padding:13px 15px;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.95rem;margin-bottom:16px;color:var(--ink);background:var(--bg-soft)}
+  .quote-form .full{grid-column:1/-1}
+  .quote-form .btn-green{width:100%;justify-content:center;padding:16px}
+  .quote-form .formnote{text-align:center;font-size:.82rem;color:var(--muted);margin-top:12px}
+
+  /* Footer */
+  footer{background:var(--forest);color:#cfe0c8;padding:64px 0 30px}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1.2fr;gap:40px}
+  footer h4{color:#fff;font-size:1.15rem;margin-bottom:18px}
+  footer a:hover{color:var(--gold-soft)}
+  .foot-links a{display:block;color:#cfe0c8;padding:5px 0;font-size:.96rem}
+  .foot-contact div{display:flex;gap:12px;align-items:flex-start;margin-bottom:14px;font-size:.96rem}
+  .foot-contact svg{width:19px;height:19px;fill:var(--gold-soft);flex:none;margin-top:3px}
+  .foot-brand img{height:54px;margin-bottom:16px;background:#fff;padding:8px 12px;border-radius:10px}
+  .social{display:flex;gap:12px;margin-top:18px}
+  .social a{width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.1);display:grid;place-items:center}
+  .social a:hover{background:var(--green)}
+  .social svg{width:18px;height:18px;fill:#fff}
+  .copyright{border-top:1px solid rgba(255,255,255,.12);margin-top:44px;padding-top:24px;text-align:center;font-size:.85rem;color:#9fb398}
+
+  /* Floating WhatsApp */
+  .float-wa{position:fixed;right:20px;bottom:20px;z-index:60;background:var(--wa);color:#fff;display:flex;align-items:center;gap:10px;padding:14px 20px;border-radius:999px;font-weight:600;box-shadow:0 14px 30px -8px rgba(37,211,102,.7);transition:transform .15s}
+  .float-wa:hover{transform:scale(1.05)}
+  .float-wa svg{width:24px;height:24px;fill:#fff}
+
+  @media(max-width:900px){
+    .cards{grid-template-columns:1fr 1fr}
+    .why-grid{grid-template-columns:1fr 1fr}
+    .gallery{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media(max-width:680px){
+    section{padding:60px 0}
+    .nav-links{display:none}
+    .nav-cta .btn-call{display:none}
+    .cards,.tgrid,.why-points,.foot-grid{grid-template-columns:1fr}
+    .why-grid{grid-template-columns:1fr 1fr}
+    .gallery{grid-template-columns:1fr 1fr;grid-auto-rows:150px}
+    .quote-form .row{grid-template-columns:1fr}
+    .float-wa span{display:none}
+    .float-wa{padding:16px}
+  }
+</style>
+</head>
+<body>
+
+<!-- SVG icon defs -->
+<svg style="display:none" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.978-1.207zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path d="M22 12a10 10 0 10-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0022 12z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.43.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.43.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 01-1.38-.9 3.7 3.7 0 01-.9-1.38c-.16-.43-.36-1.06-.41-2.23-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.43-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16zm0 3.68A6.16 6.16 0 1018.16 12 6.16 6.16 0 0012 5.84zm0 10.16A4 4 0 1116 12a4 4 0 01-4 4zm6.41-10.4a1.44 1.44 0 11-1.44-1.44 1.44 1.44 0 011.44 1.44z"/></symbol>
+</svg>
+
+<div class="concept">This is a <b>concept mockup</b> built by Searchly to show what your new website could look like. Real photos and content, refined together with you.</div>
+
+<header>
+  <div class="wrap nav">
+    <a href="#" class="brand"><img src="images/ronewa-creation-logo-2-1.png" alt="Ronewa Creations">Ronewa Creations</a>
+    <nav class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#why">Why Us</a>
+      <a href="#work">Our Work</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#quote">Get a Quote</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-call" href="tel:+27836753842"><svg><use href="#i-phone"/></svg>083 675 3842</a>
+      <a class="btn btn-wa" href="https://wa.me/27836753842?text=Hi%20Ronewa%20Creations%2C%20I%27d%20like%20a%20quote%20for%20my%20garden."><svg><use href="#i-wa"/></svg>WhatsApp</a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"><img src="images/0.jpg" alt="Beautifully landscaped garden by Ronewa Creations"></div>
+  <div class="wrap">
+    <div class="hero-inner">
+      <p class="eyebrow" style="color:var(--gold-soft)">Landscaping &middot; Garden Maintenance &middot; Irrigation</p>
+      <h1>Gardens that work as beautifully as they <span class="accent">look</span>.</h1>
+      <p class="lead">Functional, sustainable and striking outdoor spaces for homes, businesses and government, designed and maintained by a team with real botany and horticulture expertise.</p>
+      <p class="micro">Serving Soweto, Johannesburg and greater Gauteng.</p>
+      <div class="hero-cta">
+        <a class="btn btn-wa" href="https://wa.me/27836753842?text=Hi%20Ronewa%20Creations%2C%20I%27d%20like%20a%20free%20quote%20for%20my%20garden."><svg><use href="#i-wa"/></svg>Get a free quote on WhatsApp</a>
+        <a class="btn btn-ghost" href="tel:+27836753842"><svg><use href="#i-phone"/></svg>Call 083 675 3842</a>
+      </div>
+      <div class="hero-trust"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span> Trusted by homeowners, estates and corporate clients across Gauteng</div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST STRIP -->
+<div class="trust">
+  <div class="wrap trust-inner">
+    <span>As featured in &amp; member of</span>
+    <img src="images/Guild-of-Landscape-Designers.jpg" alt="Guild of Landscape Designers">
+    <img src="images/og_JCPZ-Logo.jpg" alt="Johannesburg City Parks and Zoo">
+    <img src="images/Forbes.png" alt="Forbes">
+    <img src="images/Sowetan-.png" alt="Sowetan">
+    <img src="images/Jozifm.png" alt="Jozi FM">
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="wrap">
+    <div class="shead center">
+      <p class="eyebrow">What we do</p>
+      <h2>One team for your whole outdoor space</h2>
+      <p>From first design to season-after-season care, we handle it all so your garden stays an asset, not a chore.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <div class="card-img"><img src="images/RonewaCreations-WEbsite-Picture-2-1024x569-300x200.jpg" alt="Landscaping project"></div>
+        <div class="card-body">
+          <h3>Landscaping</h3>
+          <p>Architecturally considered garden design and installation that turns an empty plot or tired yard into a functional, sustainable, head-turning space.</p>
+          <a class="card-link" href="https://wa.me/27836753842?text=Hi%2C%20I%27m%20interested%20in%20a%20landscaping%20project.">Enquire about landscaping &rarr;</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/shutterstock_281544557-small-495x400.jpg" alt="Garden maintenance"></div>
+        <div class="card-body">
+          <h3>Garden Maintenance</h3>
+          <p>Regular, reliable upkeep that keeps your garden healthy and presentable all year, from lawns and beds to pruning, clean-ups and seasonal care.</p>
+          <a class="card-link" href="https://wa.me/27836753842?text=Hi%2C%20I%27d%20like%20regular%20garden%20maintenance.">Enquire about maintenance &rarr;</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-img"><img src="images/irrigation-efficiency.jpg" alt="Irrigation system"></div>
+        <div class="card-body">
+          <h3>Irrigation</h3>
+          <p>Smart, water-wise irrigation systems designed, installed and managed to keep your garden thriving while saving water and effort.</p>
+          <a class="card-link" href="https://wa.me/27836753842?text=Hi%2C%20I%27d%20like%20to%20ask%20about%20an%20irrigation%20system.">Enquire about irrigation &rarr;</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="why" class="why">
+  <div class="wrap">
+    <div class="shead">
+      <p class="eyebrow" style="color:var(--gold-soft)">Why Ronewa Creations</p>
+      <h2>Expertise you can see in the soil</h2>
+      <p>We are not just a mowing service. Our work is grounded in real horticultural knowledge, which is why our gardens last.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-item"><h3>15+</h3><p>Years creating gardens across Gauteng</p></div>
+      <div class="why-item"><h3>3</h3><p>Sectors served: private, commercial &amp; government</p></div>
+      <div class="why-item"><h3>100%</h3><p>Designs built for function and sustainability</p></div>
+      <div class="why-item"><h3>5&#9733;</h3><p>Reputation for professionalism &amp; quality</p></div>
+    </div>
+    <div class="why-points">
+      <div class="why-point"><svg><use href="#i-check"/></svg><div><b>Botany &amp; horticulture expertise</b><span>The right plants in the right place, so your garden thrives instead of struggling.</span></div></div>
+      <div class="why-point"><svg><use href="#i-check"/></svg><div><b>Guild of Landscape Designers member</b><span>Recognised, accountable workmanship you can trust on site.</span></div></div>
+      <div class="why-point"><svg><use href="#i-check"/></svg><div><b>From homes to corporate gardens</b><span>The same care whether it is a family yard or an office development.</span></div></div>
+      <div class="why-point"><svg><use href="#i-check"/></svg><div><b>Dedicated, experienced team</b><span>Reliable people who turn up, communicate and finish the job properly.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="work">
+  <div class="wrap">
+    <div class="shead center">
+      <p class="eyebrow">Our work</p>
+      <h2>Recent gardens we have created</h2>
+      <p>A glimpse of what your space could become.</p>
+    </div>
+    <div class="gallery">
+      <a href="images/1.jpg" class="tall"><img src="images/1.jpg" alt="Landscaping project"></a>
+      <a href="images/2.jpg" class="wide"><img src="images/2.jpg" alt="Garden design"></a>
+      <a href="images/3.jpg"><img src="images/3.jpg" alt="Garden maintenance"></a>
+      <a href="images/4.jpg"><img src="images/4.jpg" alt="Landscaped space"></a>
+      <a href="images/5.jpg" class="wide"><img src="images/5.jpg" alt="Irrigation and planting"></a>
+      <a href="images/1439490128-plants.jpg"><img src="images/1439490128-plants.jpg" alt="Healthy planting"></a>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews" style="background:var(--bg-soft)">
+  <div class="wrap">
+    <div class="shead center">
+      <p class="eyebrow">In their words</p>
+      <h2>What our clients say</h2>
+    </div>
+    <div class="tgrid">
+      <div class="quote">
+        <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <p>"We engaged Ronewa Creations to install the architecturally designed office gardens for our development. We were extremely happy with the service, quality of work and professionalism. We highly recommend them without hesitation or reservation."</p>
+        <div class="who"><b>Richard van Schalkwyk</b><span>Smith Tabata Buchanan Boyes</span></div>
+      </div>
+      <div class="quote">
+        <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <p>"The work in the garden is magnificent and I take my hat off for them. The team is professional, hardworking and the result speaks for itself."</p>
+        <div class="who"><b>Homeowner</b><span>Brackendowns, South of Johannesburg</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE CTA -->
+<section id="quote" class="quotecta">
+  <div class="hero-bg"><img src="images/3.jpg" alt="Garden"></div>
+  <div class="wrap">
+    <div class="quote-inner">
+      <h2>Ready for a garden you are proud of?</h2>
+      <p>Tell us what you need and we will come back with a free, no-obligation quote. The fastest way to reach us is WhatsApp.</p>
+      <div class="hero-cta" style="justify-content:center">
+        <a class="btn btn-wa" href="https://wa.me/27836753842?text=Hi%20Ronewa%20Creations%2C%20I%27d%20like%20a%20free%20quote."><svg><use href="#i-wa"/></svg>Message us on WhatsApp</a>
+        <a class="btn btn-call" href="tel:+27836753842"><svg><use href="#i-phone"/></svg>Call 083 675 3842</a>
+      </div>
+
+      <form class="quote-form" onsubmit="return false">
+        <div class="row">
+          <div><label>Your name</label><input type="text" placeholder="e.g. Thabo Nkosi"></div>
+          <div><label>Phone / WhatsApp</label><input type="tel" placeholder="083 000 0000"></div>
+        </div>
+        <div class="row">
+          <div><label>Service needed</label><select><option>Landscaping</option><option>Garden maintenance</option><option>Irrigation</option><option>Not sure yet</option></select></div>
+          <div><label>Area / suburb</label><input type="text" placeholder="e.g. Soweto"></div>
+        </div>
+        <div class="full"><label>Tell us about your garden</label><textarea rows="3" placeholder="A few words about what you are looking for..."></textarea></div>
+        <button class="btn btn-green"><svg><use href="#i-wa"/></svg>Request my free quote</button>
+        <p class="formnote">We typically reply within a few hours during business hours.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <img src="images/ronewa-creation-logo-2-1.png" alt="Ronewa Creations">
+      <p>Ronewa Creations provides landscaping, irrigation and garden maintenance with botany and horticulture expertise, serving the private sector, government and private homeowners across Gauteng.</p>
+      <div class="social">
+        <a href="https://www.facebook.com/Ronewacreations/" aria-label="Facebook"><svg><use href="#i-fb"/></svg></a>
+        <a href="https://www.instagram.com/ronewa_creations/" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h4>Quick links</h4>
+      <div class="foot-links">
+        <a href="#services">Services</a>
+        <a href="#why">Why us</a>
+        <a href="#work">Our work</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#quote">Get a quote</a>
+      </div>
+    </div>
+    <div>
+      <h4>Get in touch</h4>
+      <div class="foot-contact">
+        <div><svg><use href="#i-phone"/></svg><span>083 675 3842<br>068 170 3377</span></div>
+        <div><svg><use href="#i-wa"/></svg><span><a href="https://wa.me/27836753842">WhatsApp us</a></span></div>
+        <div><svg><use href="#i-mail"/></svg><span>admin@ronewacreations.co.za</span></div>
+        <div><svg><use href="#i-pin"/></svg><span>1669 Koma St, Moroka, Soweto, 1818</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap copyright">&copy; 2026 Ronewa Creations. Concept mockup by Searchly.</div>
+</footer>
+
+<a class="float-wa" href="https://wa.me/27836753842?text=Hi%20Ronewa%20Creations%2C%20I%27d%20like%20a%20free%20quote." aria-label="Chat on WhatsApp"><svg><use href="#i-wa"/></svg><span>Chat with us</span></a>
+
+</body>
+</html>
